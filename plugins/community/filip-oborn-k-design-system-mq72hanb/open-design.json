@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "filip-oborn-k-design-system-mq72hanb",
+  "title": "Filip Oborník — Design System",
+  "version": "0.1.0",
+  "description": "> Category: Personal brand / marketing site > Surface: Responsive web (Next.js 16 · React 19 · Tailwind v4) > Source of truth extracted from the production codebase behind **https://filipobornik.cz**",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
